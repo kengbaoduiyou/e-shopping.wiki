@@ -65,3 +65,10 @@ This is our agile project,our group is(no,100)
 
 ##Gantt chart
 [Gantt chart](https://we.tl/t-CHMut3ftXz)
+
+
+
+
+|**ID** |**Date raised**|**Risk description**|**Likelihood of the risk occurring**|Impact if the risk occurs|**Severity**  |**Owner**|**Mitigating action**|**Status** |**Useful resources**|
+|------|-----|-----|------|-----|-----|------|-----|-----|------|
+|Haoqing Gu|[29-10-2021]|The work plan of Party A conflicts with the implementation plan of the project|Low|High|High|**Account Manager**|Establish relevant project teams within Party A, coordinate the working hours of various departments, formulate project plans, and reach an internal consensus; ; Party A shall instill the basic knowledge and importance of collaborative office system into all internal departments in advance.|Open|[**https://www.stakeholdermap.com/project-templates/business-case-template.html**]|
